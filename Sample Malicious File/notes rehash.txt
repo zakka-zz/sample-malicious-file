@@ -1,0 +1,11 @@
+Hash Asli :
+BadRabbit.exe = fbbdc39af1139aebba4da004475e8839
+DerialLock.exe = 0a7b70efba0aa93d4bc0857b87ac2fcb
+PolyRansom.exe = 3ed3fb296a477156bc51aba43d825fc0
+WannaCrypt0r.exe = 84c82835a5d21bbcf75a61706d8ab549
+
+Hasil ReHash (Zero Day) :
+BadRabbitReHash.exe = af96fef9056d87dbbe5cbda9726cbb59
+DerialLockReHash.exe = 86b0f32a83852fc9d3e504901493a7c0
+WannaCry0rReHash.exe = 0c49c6a844ce44480f5c00b59eeda55a
+PolyRansomReHash.exe = faf1cb675454ebd2d950b273f05a46bb
