@@ -1,0 +1,1 @@
+This is demo for simulate zero day attacks, where's the known will become unknown because only of the re-hashing the files, same attack differt hash legacy AV scanning with IOC will not be able to prevent this
